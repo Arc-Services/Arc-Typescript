@@ -34,7 +34,7 @@ export class Instance {
             exp: iat + 300,
             iss,
             sub,
-            dn
+            dn: dn.replace(/[^\x00-\xFF]/g, '')
         })
     }
 }
